@@ -1,0 +1,18 @@
+{
+"type": "FeatureCollection",
+"name": "EFS",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32637" } },
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": 1, "Descriptio": "HeadQuarterHQ", "X": 9.037407622, "y": 38.75262236 }, "geometry": { "type": "Point", "coordinates": [ 472812.455500000156462, 998997.083200000226498, 0.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 2, "Descriptio": "Arada_1st station", "X": 9.037619154, "y": 38.75300186 }, "geometry": { "type": "Point", "coordinates": [ 472854.179700000211596, 999020.441600000485778, 0.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 3, "Descriptio": "Kirkos_2nd station", "X": 8.986608234, "y": 38.74938465 }, "geometry": { "type": "Point", "coordinates": [ 472452.771200000308454, 993381.032299999147654, 0.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 4, "Descriptio": "Addis-ketema_3rd station", "X": 9.033464212, "y": 38.72426859 }, "geometry": { "type": "Point", "coordinates": [ 469695.939799999818206, 998563.339700000360608, 0.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 5, "Descriptio": "Nifas-silk_4th station", "X": 8.948621422, "y": 38.76514334 }, "geometry": { "type": "Point", "coordinates": [ 474182.266800000332296, 989180.143500000238419, 0.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 6, "Descriptio": "Akaki-Kality_5th station", "X": 8.886292262, "y": 38.76514334 }, "geometry": { "type": "Point", "coordinates": [ 474177.888299999758601, 982289.180500000715256, 0.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 7, "Descriptio": "Bole_6th station", "X": 9.012871735, "y": 38.8021663 }, "geometry": { "type": "Point", "coordinates": [ 478256.037100000306964, 996281.121700000017881, 0.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 8, "Descriptio": "Kolfe_7th station", "X": 9.006770498, "y": 38.68184611 }, "geometry": { "type": "Point", "coordinates": [ 465030.91579999960959, 995615.90430000051856, 0.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 9, "Descriptio": "Gulele_8th station", "X": 9.057809085000001, "y": 38.71339485 }, "geometry": { "type": "Point", "coordinates": [ 468502.976700000464916, 1001255.800699999555945, 0.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 10, "Descriptio": "Lemi-Kura_9th station", "X": 8.999980245, "y": 38.8589398 }, "geometry": { "type": "Point", "coordinates": [ 484495.495199999772012, 994852.978900000452995, 0.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 11, "Descriptio": "Lideta_10th station", "X": 9.017874953, "y": 38.74676804 }, "geometry": { "type": "Point", "coordinates": [ 472167.5466, 996838.023900000378489, 0.0 ] } }
+]
+}
